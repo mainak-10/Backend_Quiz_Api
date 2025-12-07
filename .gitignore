@@ -1,0 +1,4 @@
+#ignore node_modules directry
+node_modules/
+
+# Other entities..
